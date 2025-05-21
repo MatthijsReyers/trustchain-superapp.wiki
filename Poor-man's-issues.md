@@ -1,0 +1,4 @@
+- [ ] Home/every page needs a back button
+- [ ] Doas/wallets do not show up on home page
+- [ ] Add button for testing APK launching
+- [ ] 
