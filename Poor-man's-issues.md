@@ -4,4 +4,7 @@
 - [ ] Add basic torrent downloading example
 - [ ] Add torrent link/file hash, app name, app description to the CREATE_DAO block (Mike)
 - [ ] Start with basic unit tests
-- [ ] Create propose update page/UI
+- [ ] Create propose/vote update page/UI
+- [ ] Create propose/vote code
+- [ ] Join Dao functionality 
+
