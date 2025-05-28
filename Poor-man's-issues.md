@@ -5,8 +5,8 @@
 - [x] Add torrent link/file hash, app name, app description to the CREATE_DAO block (Mike)
 - [ ] Start with basic unit tests
 - [ ] Create propose/vote update page/UI
-- [ ] Create propose/vote code
-- [ ] Join Dao functionality 
+- [ ] Create propose/vote code (Mike & Marvin)
+- [ ] Join Dao (& voting for members) functionality (Mike)
 - [ ] Make/share planning with Rowdy
 - [ ] Create .torrent file for every magnet link that has been opened in order to prevent duplicate downloads bug
 - [ ] Feature request flow/voting (marvin)
