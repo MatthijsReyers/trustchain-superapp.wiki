@@ -8,6 +8,6 @@
 - [ ] Create propose/vote code (Mike & Marvin)
 - [ ] Join Dao (& voting for members) functionality (Mike)
 - [ ] Make/share planning with Rowdy
-- [ ] Create app/dao page+implementation (Mathtijs)
+- [ ] Create app/dao page+implementation (Matthijs)
 - [x] Create .torrent file for every magnet link that has been opened in order to prevent duplicate downloads bug (Matthijs)
 - [ ] Feature request flow/voting (marvin)
