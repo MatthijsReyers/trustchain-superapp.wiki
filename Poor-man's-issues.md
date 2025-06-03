@@ -8,5 +8,5 @@
 - [ ] Create propose/vote code (Mike & Marvin)
 - [ ] Join Dao (& voting for members) functionality (Mike)
 - [ ] Make/share planning with Rowdy
-- [ ] Create .torrent file for every magnet link that has been opened in order to prevent duplicate downloads bug
+- [ ] ~~Create .torrent file for every magnet link that has been opened in order to prevent duplicate downloads bug~~
 - [ ] Feature request flow/voting (marvin)
