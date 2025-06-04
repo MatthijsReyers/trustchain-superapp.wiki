@@ -3,11 +3,11 @@
 - [x] Add button for testing APK launching/test APK launching (Stan)
 - [x] Add basic torrent downloading example (Matthijs)
 - [x] Add torrent link/file hash, app name, app description to the CREATE_DAO block (Mike)
-- [ ] Start with basic unit tests
-- [ ] Create propose/vote update page/UI
-- [ ] Create propose/vote code (Mike & Marvin)
-- [ ] Join Dao (& voting for members) functionality (Mike)
-- [ ] Make/share planning with Rowdy
-- [ ] Create app/dao page+implementation (Matthijs)
+- [x] Start with basic unit tests
+- [x] Create propose/vote update page/UI
+- [x] Create propose/vote code (Mike & Marvin)
+- [x] Join Dao (& voting for members) functionality (Mike)
+- [x] Make/share planning with Rowdy
+- [x] Create app/dao page+implementation (Matthijs)
 - [x] Create .torrent file for every magnet link that has been opened in order to prevent duplicate downloads bug (Matthijs)
-- [ ] Feature request flow/voting (marvin)
+- [x] Feature request flow/voting (marvin)
