@@ -14,4 +14,4 @@
 
 - [ ] Fix `java.lang.AssertionError: Failed to close dex file in finalizer.` when closing a dynamically loaded APK
 - [ ] Show "collecting votes" state in button if there is already a join DOA request for the user
-- [ ] 
+- [ ] Fetch latest version of apps on the home screen instead of on the app details page
