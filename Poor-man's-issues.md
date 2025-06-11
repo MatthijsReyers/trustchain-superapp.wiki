@@ -19,3 +19,4 @@
 - [ ] Remove the dependency on `magnet.DisplayName` in AppDetails.kt. In case a torrent contains multiple files it does not have to be the case that the displayname is the same as the actual APK file. It could even be that there are multiple APK files in one torrent.
 - [ ] Change the voting threshold to be a percentage instead of an absolute value. Right now if you set the voting threshold higher than 1 you will forever be alone in the DAO.
 - [ ] Find out how the moving of funds/join of dao is finalized.
+- [ ] Split the JOIN_BLOCK in a CREATE_APP_BLOCK and a JOIN_BLOCK. That saves memory in all join blocks.
