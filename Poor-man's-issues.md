@@ -18,3 +18,4 @@
 - [ ] rename `sharedWallet` package to transactionData and create a `BaseP2PTransaction` class with app name/description/etc. for all transaction types to intherit from.
 - [ ] Remove the dependency on `magnet.DisplayName` in AppDetails.kt. In case a torrent contains multiple files it does not have to be the case that the displayname is the same as the actual APK file. It could even be that there are multiple APK files in one torrent.
 - [ ] Change the voting threshold to be a percentage instead of an absolute value. Right now if you set the voting threshold higher than 1 you will forever be alone in the DAO.
+- [ ] Find out how the moving of funds/join of dao is finalized.
