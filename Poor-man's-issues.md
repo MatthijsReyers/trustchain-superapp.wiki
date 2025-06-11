@@ -13,7 +13,7 @@
 - [x] Feature request flow/voting (marvin)
 
 - [ ] Fix `java.lang.AssertionError: Failed to close dex file in finalizer.` when closing a dynamically loaded APK
-- [ ] Show "collecting votes" state in button if there is already a join DOA request for the user
-- [ ] Fetch latest version of apps on the home screen instead of on the app details page
+- [x] Show "collecting votes" state in button if there is already a join DOA request for the user (Matthijs)
+- [ ] Fetch latest version of apps on the home screen instead of on the app details page (Matthijs)
 - [ ] rename `sharedWallet` package to transactionData and create a `BaseP2PTransaction` class with app name/description/etc. for all transaction types to intherit from.
 - [ ] Remove the dependency on `magnet.DisplayName` in AppDetails.kt. In case a torrent contains multiple files it does not have to be the case that the displayname is the same as the actual APK file. It could even be that there are multiple APK files in one torrent.
