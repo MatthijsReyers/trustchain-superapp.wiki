@@ -21,3 +21,4 @@
 - [ ] Find out how the moving of funds/join of dao is finalized.
 - [ ] Split the JOIN_BLOCK in a CREATE_APP_BLOCK and a JOIN_BLOCK. That saves memory in all join blocks.
 - [ ] Rename Sharedwallet package into something that is more logical for our app.
+- [ ] Add chain listeners to home page so the UI updates quickly
