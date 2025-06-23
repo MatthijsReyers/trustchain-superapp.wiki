@@ -14,11 +14,11 @@
 
 - [ ] Fix `java.lang.AssertionError: Failed to close dex file in finalizer.` when closing a dynamically loaded APK
 - [x] Show "collecting votes" state in button if there is already a join DOA request for the user (Matthijs)
-- [ ] Fetch latest version of apps on the home screen instead of on the app details page (Matthijs)
-- [ ] rename `sharedWallet` package to transactionData and create a `BaseP2PTransaction` class with app name/description/etc. for all transaction types to intherit from.
+- [x] Fetch latest version of apps on the home screen instead of on the app details page (Matthijs)
+- [x] rename `sharedWallet` package to transactionData and create a `BaseP2PTransaction` class with app name/description/etc. for all transaction types to intherit from.
 - [ ] Remove the dependency on `magnet.DisplayName` in AppDetails.kt. In case a torrent contains multiple files it does not have to be the case that the displayname is the same as the actual APK file. It could even be that there are multiple APK files in one torrent.
 - [ ] Change the voting threshold to be a percentage instead of an absolute value. Right now if you set the voting threshold higher than 1 you will forever be alone in the DAO.
-- [ ] Find out how the moving of funds/join of dao is finalized.
+- [x] Find out how the moving of funds/join of dao is finalized.
 - [ ] Split the JOIN_BLOCK in a CREATE_APP_BLOCK and a JOIN_BLOCK. That saves memory in all join blocks.
 - [ ] Rename Sharedwallet package into something that is more logical for our app.
-- [ ] Add chain listeners to home page so the UI updates quickly
+- [x] Add chain listeners to home page so the UI updates quickly
