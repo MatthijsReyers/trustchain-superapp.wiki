@@ -12,7 +12,7 @@
 - [x] Create .torrent file for every magnet link that has been opened in order to prevent duplicate downloads bug (Matthijs)
 - [x] Feature request flow/voting (marvin)
 
-- [ ] Fix `java.lang.AssertionError: Failed to close dex file in finalizer.` when closing a dynamically loaded APK
+- [ ] ~~Fix `java.lang.AssertionError: Failed to close dex file in finalizer.` when closing a dynamically loaded APK~~
 - [x] Show "collecting votes" state in button if there is already a join DOA request for the user (Matthijs)
 - [x] Fetch latest version of apps on the home screen instead of on the app details page (Matthijs)
 - [x] rename `sharedWallet` package to transactionData and create a `BaseP2PTransaction` class with app name/description/etc. for all transaction types to intherit from.
