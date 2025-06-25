@@ -2,11 +2,15 @@
 ```
 - Introduction 
 -- "Self evolving blockchain" project goals
+-- Motivation (i.e. Google is kinda evil man...)
 -- What is the P2PlayStore?
 -- Current state of the art?
+
 - P2PlayStore internals 
--- TrustChain (how/what kind of trustchain blocks we use)
--- Active record code style (for better re usability, the issues 
+-- How we use the TrustChain (how/what kind of trustchain blocks we use)
+-- Active record code style (for better re usability, addresses the issues we had with reusing 
+-- Maintainability 
+
 - Flowchart 
 
 ```
