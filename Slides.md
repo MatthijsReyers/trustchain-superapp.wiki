@@ -1,16 +1,15 @@
 
-```
-- Introduction 
--- "Self evolving blockchain" project goals
--- Motivation (i.e. Google is kinda evil man...)
--- What is the P2PlayStore /contribution ?
--- Current state of the art? (Marvin)
+### Introduction 
+- "Self evolving blockchain" project goals
+- Motivation (i.e. Google is kinda evil man...)
+- What is the P2PlayStore /contribution ?
+- Current state of the art? (Marvin)
 
-- P2PlayStore internals 
--- How we use the TrustChain (how/what kind of trustchain blocks we use) - Marvin
--- Torrent
--- Active record code style (for better re usability, addresses the issues we had with reusing) - Matthijs
--- Maintainability (unit tests)
+### P2PlayStore internals 
+- How we use the TrustChain (how/what kind of trustchain blocks we use) - Marvin
+- Torrents/screenshots - Stan
+- Active record code style (for better re usability, addresses the issues we had with reusing) - Matthijs
+- Maintainability (unit tests) - Matthijs
 
 - Demo
 
