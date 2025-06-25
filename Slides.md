@@ -1,8 +1,8 @@
 
 ### Introduction 
-- "Self evolving blockchain" project goals
-- Motivation (i.e. Google is kinda evil man...)
-- What is the P2PlayStore /contribution ?
+- "Self evolving blockchain" project goals Mike
+- Motivation (i.e. Google is kinda evil man...) Mike
+- What is the P2PlayStore /contribution ? Mike
 - Current state of the art? (Marvin)
 
 ### P2PlayStore internals 
