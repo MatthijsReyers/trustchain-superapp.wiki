@@ -9,8 +9,9 @@
 - P2PlayStore internals 
 -- How we use the TrustChain (how/what kind of trustchain blocks we use)
 -- Active record code style (for better re usability, addresses the issues we had with reusing 
--- Maintainability 
+-- Maintainability (unit tests)
 
-- Flowchart 
+- Demo
 
+- Questions?
 ```
