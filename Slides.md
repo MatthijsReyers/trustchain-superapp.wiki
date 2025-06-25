@@ -3,8 +3,8 @@
 - Introduction 
 -- "Self evolving blockchain" project goals
 -- Motivation (i.e. Google is kinda evil man...)
--- What is the P2PlayStore?
--- Current state of the art?
+-- What is the P2PlayStore /contribution ?
+-- Current state of the art? (Marvin)
 
 - P2PlayStore internals 
 -- How we use the TrustChain (how/what kind of trustchain blocks we use) - 
