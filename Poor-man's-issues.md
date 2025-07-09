@@ -22,4 +22,4 @@
 - [ ] ~~Split the JOIN_BLOCK in a CREATE_APP_BLOCK and a JOIN_BLOCK. That saves memory in all join blocks.~~
 - [x] Rename Sharedwallet package into something that is more logical for our app.
 - [x] Add chain listeners to home page so the UI updates quickly (Matthijs)
-- [ ] Fix icons no longer working after transaction data refactor (Mike)
+- [x] Fix icons no longer working after transaction data refactor (Mike)
